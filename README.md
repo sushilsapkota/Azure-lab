@@ -82,44 +82,8 @@ This lab covers user management, RBAC, SSPR, and Conditional Access
 
 ---
 
-## 💡 Interview Talking Points
 
-**RBAC:**
-> "I assigned roles based on least privilege — 
-> Helpdesk Admin for IT support, Reader for Finance, 
-> ensuring users only have access they need."
 
-**SSPR:**
-> "I configured Self-Service Password Reset reducing 
-> helpdesk tickets by allowing users to reset their 
-> own passwords securely."
-
-**Conditional Access:**
-> "I created a Conditional Access policy requiring MFA 
-> for all users across all cloud apps, set to 
-> Report-only first to monitor impact before enforcing."
-
----
-
-## 📸 Screenshots
-| Screenshot | Description |
-|---|---|
-| users_list.PNG | All users created |
-| groups_list.PNG | Security groups |
-| alex_turner_profile.PNG | User profile with assigned role |
-| helpdesk_admin_assignment.PNG | RBAC role assignment |
-| password_reset.PNG | Password reset for Emma HR |
-| sspr_enabled.PNG | SSPR configuration |
-| conditional_access_overview.PNG | CA overview page |
-| conditional_access_policy.PNG | MFA policy created |
-
----
-
-## 📅 Next Labs
-- [ ] Azure Virtual Machines
-- [ ] Azure Networking (VNet, NSG, Subnets)
-- [ ] Microsoft Intune MDM
-- [ ] Azure AD Connect (On-premise to Cloud sync)
 
 ---
 
