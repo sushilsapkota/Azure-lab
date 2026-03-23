@@ -80,15 +80,10 @@ This lab covers user management, RBAC, SSPR, and Conditional Access
 - Configured SSPR for self-service password reset
 - Created Conditional Access policy requiring MFA
 
----
 
-
-
-
----
 
 ## 👤 Author
 **Sushil Sapkota**
 
 
----
+
